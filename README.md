@@ -11,7 +11,7 @@ Passionate about building AI-powered applications using Generative AI, RAG, Agen
 ### Programming
 - Python
 - SQL
-- 
+  
 ### Generative AI
 - OpenAI
 - LangChain
