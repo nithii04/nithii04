@@ -1,16 +1,79 @@
-## Hi there 👋
+# Hi 👋 I'm Nithish Chandran
 
-<!--
-**nithii04/nithii04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Generative AI Engineer | Data Scientist
 
-Here are some ideas to get you started:
+Passionate about building AI-powered applications using Generative AI, RAG, Agentic AI, Machine Learning and Cloud Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technical Skills
+
+### Programming
+- Python
+- SQL
+- 
+### Generative AI
+- OpenAI
+- LangChain
+- RAG
+- Agentic AI
+- LLMs
+- HuggingFace
+- Gemini
+- Llama
+
+### Machine Learning
+- Classification
+- Regression
+- Clustering
+- NLP
+- Deep Learning
+- Neural Networks
+
+### Cloud
+- AWS
+- Azure
+- GCP
+
+### Databases
+- MySQL
+- PostgreSQL
+- MongoDB
+- Vector Databases
+
+### Tools
+- Docker
+- Kubernetes
+- Git
+- FastAPI
+- Streamlit
+
+---
+
+## 📌 Featured Projects
+
+### Resume RAG Chatbot
+AI-powered chatbot that answers questions from uploaded resumes using RAG architecture.
+
+### GenAI Intelligent Document Processing
+Document Classification and Extraction using Amazon Comprehend, Textract and SageMaker.
+
+### Healthcare RAG Assistant
+Retrieval-Augmented Generation system for healthcare document analysis.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced RAG
+- Agentic AI
+- LangGraph
+- Production LLM Systems
+- MLOps
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/nithish-chandran-9aa15414a/
+- Email: nithishchandran0409@gmail.com
